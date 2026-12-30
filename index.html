@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MGO للتجارة والتوريدات | MGO Trading & Supplies</title>
+    <meta name="description" content="شركة MGO للتجارة والتوريدات (ش.م.م) — الخرطوم، السودان. حلول متكاملة في التجارة العامة، الاستيراد والتصدير، التعدين والذهب، والمحاصيل الزراعية.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://example.com/">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo & Tajawal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#0f2942',
+                            light: '#163a5c',
+                            dark: '#091a2b',
+                        },
+                        gold: {
+                            DEFAULT: '#c9a227',
+                            light: '#e0bc4a',
+                            dark: '#a68318',
+                        }
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        tajawal: ['Tajawal', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Cairo', 'Tajawal', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        .hero-pattern {
+            background-color: #0f2942;
+            background-image: 
+                radial-gradient(at 80% 0%, rgba(201, 162, 39, 0.15) 0px, transparent 50%),
+                radial-gradient(at 0% 50%, rgba(22, 58, 92, 0.8) 0px, transparent 50%),
+                linear-gradient(rgba(15, 41, 66, 0.88), rgba(9, 26, 43, 0.94));
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-white">
+
+    <!-- 1. Sticky Navigation Bar -->
+    <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-xl bg-navy flex items-center justify-center shadow-md group-hover:bg-navy-light transition-colors relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-gold/20 to-transparent"></div>
+                        <span class="text-gold font-black text-xl tracking-tighter relative z-10">MGO</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-navy font-extrabold text-lg leading-tight">MGO للتجارة والتوريدات</span>
+                        <span class="text-xs text-slate-500 font-semibold tracking-wide">MGO Trading & Supplies</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#home" class="text-slate-700 hover:text-gold font-bold transition-colors text-sm">الرئيسية</a>
+                    <a href="#about" class="text-slate-700 hover:text-gold font-bold transition-colors text-sm">عن الشركة</a>
+                    <a href="#services" class="text-slate-700 hover:text-gold font-bold transition-colors text-sm">خدماتنا</a>
+                    <a href="#sectors" class="text-slate-700 hover:text-gold font-bold transition-colors text-sm">قطاعاتنا</a>
+                    <a href="#why-us" class="text-slate-700 hover:text-gold font-bold transition-colors text-sm">لماذا نحن</a>
+                    <a href="#contact" class="text-slate-700 hover:text-gold font-bold transition-colors text-sm">تواصل معنا</a>
+                </nav>
+
+                <!-- CTA Button & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="#contact" class="hidden sm:inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white font-bold px-5 py-2.5 rounded-xl shadow-md hover:shadow-lg transition-all text-sm border border-navy">
+                        <span>اطلب عرض سعر</span>
+                        <i class="fa-solid fa-arrow-left text-gold text-xs"></i>
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="فتح القائمة" class="md:hidden p-2.5 rounded-xl text-navy hover:bg-slate-100 transition-colors">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 shadow-lg">
+            <div class="px-4 pt-3 pb-5 space-y-2">
+                <a href="#home" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-800 hover:bg-slate-50 hover:text-gold font-bold">الرئيسية</a>
+                <a href="#about" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-800 hover:bg-slate-50 hover:text-gold font-bold">عن الشركة</a>
+                <a href="#services" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-800 hover:bg-slate-50 hover:text-gold font-bold">خدماتنا</a>
+                <a href="#sectors" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-800 hover:bg-slate-50 hover:text-gold font-bold">قطاعاتنا</a>
+                <a href="#why-us" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-800 hover:bg-slate-50 hover:text-gold font-bold">لماذا نحن</a>
+                <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-800 hover:bg-slate-50 hover:text-gold font-bold">تواصل معنا</a>
+                <a href="#contact" class="mobile-link block text-center mt-3 bg-gold hover:bg-gold-dark text-navy font-extrabold px-4 py-3 rounded-xl transition-colors">اطلب عرض سعر</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="hero-pattern relative overflow-hidden py-20 sm:py-28 lg:py-36">
+        <!-- Decorative Elements -->
+        <div class="absolute top-0 left-0 w-72 h-72 bg-gold/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-blue-400/10 rounded-full blur-3xl translate-x-1/3 translate-y-1/3 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Text Content -->
+                <div class="lg:col-span-7 text-center lg:text-right">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-gold/30 text-gold-light text-xs sm:text-sm font-bold mb-6">
+                        <i class="fa-solid fa-certificate text-gold"></i>
+                        <span>شركة مسجلة رسمياً • سجل تجاري رقم 184592</span>
+                    </div>
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white leading-tight mb-6">
+                        شريكك الموثوق في <span class="text-gold">التجارة العامة</span> والاستيراد والتصدير
+                    </h1>
+                    <p class="text-slate-300 text-base sm:text-lg lg:text-xl leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
+                        نقدم في <strong class="text-white">MGO للتجارة والتوريدات</strong> حلولاً تجارية ولوجستية متكاملة تربط بين الأسواق السودانية والدولية بأعلى معايير الجودة، الدقة، والالتزام بالمواعيد.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#contact" class="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-light text-navy font-extrabold px-8 py-4 rounded-xl shadow-lg shadow-gold/20 transition-all hover:-translate-y-0.5 text-base">
+                            <span>تواصل معنا</span>
+                            <i class="fa-solid fa-paper-plane text-sm"></i>
+                        </a>
+                        <a href="#services" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-xl border border-white/20 backdrop-blur-sm transition-all text-base">
+                            <span>استعرض خدماتنا</span>
+                            <i class="fa-solid fa-chevron-down text-xs text-gold"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Highlight Card -->
+                <div class="lg:col-span-5 hidden lg:block">
+                    <div class="glass-card rounded-3xl p-8 shadow-2xl relative">
+                        <div class="flex items-center gap-4 mb-6 pb-6 border-b border-white/10">
+                            <div class="w-14 h-14 rounded-2xl bg-gold/20 text-gold flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-globe"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-white font-bold text-lg">التميز في التجارة الدولية</h3>
+                                <p class="text-slate-300 text-sm">الخرطوم، جمهورية السودان — تغطية إقليمية وعالمية</p>
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between bg-white/5 p-4 rounded-2xl">
+                                <span class="text-slate-300 text-sm font-medium">الشكل القانوني</span>
+                                <span class="text-white font-bold text-sm">ش.ذ.م.م (ش.م.م)</span>
+                            </div>
+                            <div class="flex items-center justify-between bg-white/5 p-4 rounded-2xl">
+                                <span class="text-slate-300 text-sm font-medium">رقم السجل التجاري</span>
+                                <span class="text-gold font-extrabold text-sm tracking-wider">184592</span>
+                            </div>
+                            <div class="flex items-center justify-between bg-white/5 p-4 rounded-2xl">
+                                <span class="text-slate-300 text-sm font-medium">المقر الرئيسي</span>
+                                <span class="text-white font-bold text-sm">الخرطوم، جمهورية السودان</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. About Us Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <!-- Visual Side -->
+                <div class="relative">
+                    <div class="rounded-3xl overflow-hidden shadow-xl bg-navy text-white p-8 sm:p-10 relative">
+                        <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-gold via-gold-light to-gold"></div>
+                        <i class="fa-solid fa-building-columns text-5xl text-gold/20 mb-6"></i>
+                        <h3 class="text-2xl sm:text-3xl font-black mb-4 leading-snug">موثوقية قانونية وخبرة راسخة في السوق السوداني والإقليمي</h3>
+                        <p class="text-slate-300 leading-relaxed mb-8">
+                            تعمل شركة <span class="text-gold font-bold">MGO للتجارة والتوريدات</span> كشركة ذات مسؤولية محدودة (ش.م.م) مقيدة رسمياً تحت رقم سجل تجاري <span class="text-white font-bold">184592</span>، مما يمنح عملاءنا وشركاءنا أعلى درجات الأمان والشفافية في كافة المعاملات والعقود التجارية.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 pt-6 border-t border-white/10">
+                            <div>
+                                <div class="text-gold font-black text-2xl sm:text-3xl">+100%</div>
+                                <div class="text-slate-300 text-xs sm:text-sm mt-1">التزام بالمعايير القانونية</div>
+                            </div>
+                            <div>
+                                <div class="text-gold font-black text-2xl sm:text-3xl">24/7</div>
+                                <div class="text-slate-300 text-xs sm:text-sm mt-1">متابعة ودعم لوجستي</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content Side -->
+                <div>
+                    <span class="text-gold font-extrabold text-sm tracking-wider uppercase block mb-2">عن الشركة</span>
+                    <h2 class="text-3xl sm:text-4xl font-black text-navy mb-6">نحن نبني جسور الثقة في عالم التجارة والتوريدات</h2>
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed mb-6">
+                        تأسست في قلب العاصمة السودانية الخرطوم لتكون شركة <strong>MGO للتجارة والتوريدات</strong> شريكاً استراتيجياً للمؤسسات والشركات الباحثة عن التميز في سلاسل الإمداد، التجارة العامة، وخدمات الاستيراد والتصدير.
+                    </p>
+                    <p class="text-slate-600 text-base leading-relaxed mb-8">
+                        نلتزم بتقديم منتجات وخدمات مطابقة لأعلى المواصفات القياسية العالمية، معتمدين على شبكة واسعة من الموردين المعتمدين وفريق عمل متخصص يضمن تنفيذ الصفقات بدقة وكفاءة عالية.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-gold/15 text-gold flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </span>
+                            <span class="text-slate-700 font-bold">رؤيتنا: أن نكون الخيار الأول للتوريدات والتجارة الدولية في السودان والمنطقة.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-gold/15 text-gold flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </span>
+                            <span class="text-slate-700 font-bold">رسالتنا: توفير حلول تجارية مرنة وموثوقة تضيف قيمة حقيقية لعملائنا.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Services Grid -->
+    <section id="services" class="py-20 bg-slate-50 border-y border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-gold font-extrabold text-sm tracking-wider uppercase block mb-2">خدماتنا الأساسية</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-navy mb-4">حلول تجارية متكاملة تلبي كافة احتياجاتك</h2>
+                <p class="text-slate-600 text-base sm:text-lg">نقدم مجموعة شاملة من الخدمات المصممة لدعم أعمالك بكفاءة وموثوقية عالية في السوق المحلي والدولي.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 group">
+                    <div class="w-16 h-16 rounded-2xl bg-navy/5 text-navy group-hover:bg-navy group-hover:text-gold flex items-center justify-center text-2xl mb-6 transition-colors duration-300">
+                        <i class="fa-solid fa-boxes-stacked"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-navy mb-3">التجارة العامة</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        إدارة وتنفيذ صفقات تجارية متنوعة في مختلف القطاعات بمرونة عالية وأسعار تنافسية تناسب متطلبات السوق.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 group">
+                    <div class="w-16 h-16 rounded-2xl bg-navy/5 text-navy group-hover:bg-navy group-hover:text-gold flex items-center justify-center text-2xl mb-6 transition-colors duration-300">
+                        <i class="fa-solid fa-ship"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-navy mb-3">الاستيراد والتصدير</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        ربط الأسواق السودانية والعربية بالأسواق العالمية عبر عمليات استيراد وتصدير موثوقة ومطابقة للمواصفات الدولية.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 group">
+                    <div class="w-16 h-16 rounded-2xl bg-navy/5 text-navy group-hover:bg-navy group-hover:text-gold flex items-center justify-center text-2xl mb-6 transition-colors duration-300">
+                        <i class="fa-solid fa-truck-ramp-box"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-navy mb-3">التوريدات العمومية</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        توفير كافة المستلزمات والتوريدات للشركات والمؤسسات والهيئات بجودة مضمونة وفي المواعيد المحددة.
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 group">
+                    <div class="w-16 h-16 rounded-2xl bg-navy/5 text-navy group-hover:bg-navy group-hover:text-gold flex items-center justify-center text-2xl mb-6 transition-colors duration-300">
+                        <i class="fa-solid fa-route"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-navy mb-3">الخدمات اللوجستية والتجارية</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        تنسيق الشحن، التخليص الجمركي، والاستشارات التجارية لضمان وصول شحناتك بأمان وسلاسة تامة.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Key Sectors: Mining & Agriculture Gallery -->
+    <section id="sectors" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-gold font-extrabold text-sm tracking-wider uppercase block mb-2">قطاعاتنا الحيوية</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-navy mb-4">التعدين والإنتاج الزراعي</h2>
+                <p class="text-slate-600 text-base sm:text-lg">نركز على دعم وتصدير أبرز الثروات الطبيعية والمنتجات الزراعية من جمهورية السودان إلى الأسواق العالمية.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Mining Card -->
+                <div class="group rounded-3xl overflow-hidden shadow-md border border-slate-200/80 bg-slate-50">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1578319439584-104c94d37305?auto=format&fit=crop&w=1000&q=80" alt="قطاع التعدين والمعادن" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy/85 via-navy/20 to-transparent"></div>
+                        <div class="absolute bottom-5 right-6 left-6 text-white">
+                            <span class="inline-block px-3 py-1 rounded-full bg-gold text-navy font-extrabold text-xs mb-2">التعدين</span>
+                            <h3 class="text-2xl font-black">مشاريع التعدين وتصدير المعادن</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            توريد المعدات وتنسيق عمليات التعدين وتصدير الخامات المعدنية وفق معايير الجودة والالتزام الدولي.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Agriculture Card -->
+                <div class="group rounded-3xl overflow-hidden shadow-md border border-slate-200/80 bg-slate-50">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80" alt="القطاع الزراعي والمحاصيل" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy/85 via-navy/20 to-transparent"></div>
+                        <div class="absolute bottom-5 right-6 left-6 text-white">
+                            <span class="inline-block px-3 py-1 rounded-full bg-gold text-navy font-extrabold text-xs mb-2">الزراعة</span>
+                            <h3 class="text-2xl font-black">المحاصيل الزراعية والصادرات</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            تصدير وتوريد المحاصيل الزراعية السودانية عالية الجودة مثل السمسم والحبوب والمنتجات الغذائية للأسواق الإقليمية والعالمية.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Why Choose Us / Key Stats -->
+    <section id="why-us" class="py-20 bg-navy text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#c9a227_1px,transparent_1px)] [background-size:20px_20px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-gold font-extrabold text-sm tracking-wider uppercase block mb-2">لماذا تختار MGO؟</span>
+                <h2 class="text-3xl sm:text-4xl font-black mb-4">معايير الجودة والالتزام هي أساس نجاحنا</h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-card rounded-2xl p-6 text-center hover:border-gold/50 transition-colors">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-gold/20 text-gold flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold mb-2">جودة مضمونة</h3>
+                    <p class="text-slate-300 text-sm">نلتزم بتوفير منتجات وخدمات مطابقة لأعلى معايير الجودة والاعتماد.</p>
+                </div>
+
+                <div class="glass-card rounded-2xl p-6 text-center hover:border-gold/50 transition-colors">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-gold/20 text-gold flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold mb-2">التزام بالمواعيد</h3>
+                    <p class="text-slate-300 text-sm">نحترم جدول أعمال عملائنا ونضمن التسليم الدقيق في الموعد المتفق عليه.</p>
+                </div>
+
+                <div class="glass-card rounded-2xl p-6 text-center hover:border-gold/50 transition-colors">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-gold/20 text-gold flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-earth-africa"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold mb-2">شبكة موردين دولية</h3>
+                    <p class="text-slate-300 text-sm">شراكات قوية مع موردين ومصنعين موثوقين داخل السودان وخارجها.</p>
+                </div>
+
+                <div class="glass-card rounded-2xl p-6 text-center hover:border-gold/50 transition-colors">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-gold/20 text-gold flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold mb-2">دعم متواصل</h3>
+                    <p class="text-slate-300 text-sm">فريق خدمة عملاء متخصص لمتابعة طلباتكم والإجابة عن استفساراتكم.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12">
+                <!-- Contact Info -->
+                <div class="lg:col-span-5">
+                    <span class="text-gold font-extrabold text-sm tracking-wider uppercase block mb-2">تواصل معنا</span>
+                    <h2 class="text-3xl sm:text-4xl font-black text-navy mb-4">يسعدنا تواصلك معنا</h2>
+                    <p class="text-slate-600 mb-8 leading-relaxed">
+                        سواء كنت تبحث عن عرض سعر، شراكة تجارية، أو استفسار حول خدمات الاستيراد والتصدير والتوريدات، فريقنا جاهز للرد عليك.
+                    </p>
+
+                    <div class="space-y-5">
+                        <!-- Address -->
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <div class="w-12 h-12 rounded-xl bg-navy text-gold flex items-center justify-center shrink-0 text-lg">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy mb-1">العنوان</h4>
+                                <p class="text-slate-600 text-sm">الخرطوم، جمهورية السودان</p>
+                            </div>
+                        </div>
+
+                        <!-- Phones -->
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <div class="w-12 h-12 rounded-xl bg-navy text-gold flex items-center justify-center shrink-0 text-lg">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h4 class="font-bold text-navy mb-1">أرقام التواصل</h4>
+                                <div class="flex flex-col gap-1 text-sm font-semibold text-slate-700" dir="ltr">
+                                    <a href="tel:+249912366611" class="hover:text-gold transition-colors text-right">+249912366611</a>
+                                    <a href="tel:+249913333316" class="hover:text-gold transition-colors text-right">+249913333316</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <div class="w-12 h-12 rounded-xl bg-navy text-gold flex items-center justify-center shrink-0 text-lg">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h4 class="font-bold text-navy mb-1">البريد الإلكتروني الرسمي</h4>
+                                <a href="mailto:mgobusiness316@gmail.com" class="text-slate-700 hover:text-gold font-semibold text-sm break-all transition-colors" dir="ltr">
+                                    mgobusiness316@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Legal Info -->
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <div class="w-12 h-12 rounded-xl bg-navy text-gold flex items-center justify-center shrink-0 text-lg">
+                                <i class="fa-solid fa-file-contract"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy mb-1">البيانات القانونية</h4>
+                                <p class="text-slate-600 text-sm">شركة ذات مسؤولية محدودة (ش.م.م) • سجل تجاري: 184592</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Contact Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200/80 shadow-sm">
+                        <h3 class="text-2xl font-extrabold text-navy mb-6">أرسل لنا رسالة</h3>
+
+                        <!-- Success Message Box (Hidden by default) -->
+                        <div id="form-success" class="hidden mb-6 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-800 flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-emerald-600 text-xl"></i>
+                            <div>
+                                <div class="font-bold text-sm">تم إرسال رسالتك بنجاح!</div>
+                                <div class="text-xs mt-0.5">شكراً لتواصلك مع MGO للتجارة والتوريدات. سيقوم فريقنا بالرد عليك في أقرب وقت عبر البريد الإلكتروني.</div>
+                            </div>
+                        </div>
+
+                        <form id="contact-form" class="space-y-5">
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="name" class="block text-sm font-bold text-navy mb-2">الاسم الكامل</label>
+                                    <input type="text" id="name" required placeholder="أدخل اسمك الكامل" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 focus:border-gold focus:ring-2 focus:ring-gold/20 outline-none transition-all text-sm">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-sm font-bold text-navy mb-2">البريد الإلكتروني</label>
+                                    <input type="email" id="email" required placeholder="example@domain.com" dir="ltr" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 focus:border-gold focus:ring-2 focus:ring-gold/20 outline-none transition-all text-sm text-right">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="subject" class="block text-sm font-bold text-navy mb-2">الموضوع</label>
+                                <input type="text" id="subject" required placeholder="مثال: طلب عرض سعر لتوريدات عمومية" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 focus:border-gold focus:ring-2 focus:ring-gold/20 outline-none transition-all text-sm">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-bold text-navy mb-2">الرسالة</label>
+                                <textarea id="message" rows="4" required placeholder="اكتب تفاصيل طلبك أو استفسارك هنا..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 focus:border-gold focus:ring-2 focus:ring-gold/20 outline-none transition-all text-sm resize-none"></textarea>
+                            </div>
+                            <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-navy hover:bg-navy-light text-white font-extrabold px-8 py-3.5 rounded-xl shadow-md hover:shadow-lg transition-all">
+                                <span>إرسال الرسالة</span>
+                                <i class="fa-solid fa-paper-plane text-gold text-sm"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="bg-navy-dark text-slate-300 pt-14 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-white/10">
+                <!-- Brand -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-lg bg-gold flex items-center justify-center">
+                            <span class="text-navy font-black text-lg">MGO</span>
+                        </div>
+                        <span class="text-white font-extrabold text-xl">MGO للتجارة والتوريدات</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed max-w-md mb-4">
+                        شركة ذات مسؤولية محدودة (ش.م.م) رائدة في مجالات التجارة العامة، الاستيراد والتصدير، التوريدات العمومية، والخدمات اللوجستية في جمهورية السودان.
+                    </p>
+                    <div class="text-xs text-slate-500">سجل تجاري رقم: 184592 • الخرطوم، جمهورية السودان</div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">روابط سريعة</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-gold transition-colors">الرئيسية</a></li>
+                        <li><a href="#about" class="hover:text-gold transition-colors">عن الشركة</a></li>
+                        <li><a href="#services" class="hover:text-gold transition-colors">خدماتنا</a></li>
+                        <li><a href="#sectors" class="hover:text-gold transition-colors">قطاعاتنا</a></li>
+                        <li><a href="#why-us" class="hover:text-gold transition-colors">لماذا نحن</a></li>
+                        <li><a href="#contact" class="hover:text-gold transition-colors">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Summary -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">معلومات التواصل</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-location-dot text-gold mt-1"></i>
+                            <span>الخرطوم، جمهورية السودان</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-phone text-gold"></i>
+                            <span dir="ltr">+249912366611 / +249913333316</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-envelope text-gold"></i>
+                            <a href="mailto:mgobusiness316@gmail.com" class="hover:text-gold transition-colors break-all" dir="ltr">mgobusiness316@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>© 2026 شركة MGO للتجارة والتوريدات (ش.م.م). جميع الحقوق محفوظة.</p>
+                <p>MGO Trading & Supplies — Khartoum, Sudan</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/249912366611" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب"
+       class="fixed bottom-6 left-6 z-40 w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white shadow-xl flex items-center justify-center text-2xl transition-transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript for Interactions -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Contact Form Handling
+        const contactForm = document.getElementById('contact-form');
+        const formSuccess = document.getElementById('form-success');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            formSuccess.classList.remove('hidden');
+            contactForm.reset();
+
+            // Smooth scroll to confirmation message
+            formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+            // Hide message after 8 seconds
+            setTimeout(() => {
+                formSuccess.classList.add('hidden');
+            }, 8000);
+        });
+    </script>
+</body>
+</html>
